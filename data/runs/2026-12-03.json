@@ -1,0 +1,63 @@
+{
+  "day": "2026-12-03",
+  "mode": "collect",
+  "fetched_at": "2026-12-03T01:09:27.096957+00:00",
+  "errors": [],
+  "candidate_count": 24,
+  "records": [
+    {
+      "candidate": {
+        "id": "fe9f3047591c3d654359",
+        "kind": "release",
+        "repo": "openai/openai-agents-python",
+        "title": "OpenAI Agents SDK v1.0.0-alpha.3",
+        "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.3",
+        "published": "2026-12-02T08:37:55Z",
+        "tag": "v1.0.0-alpha.3",
+        "prerelease": true,
+        "text": "# OpenAI Agents SDK v1.0.0-alpha.3\n\nBuild agents in Python with the Codex harness. This release runs the same agent loop as the Codex CLI inside your Python process. Your application supplies tools, access checks, approvals, and storage.\n\n## What's changed\n\n- `from openai_agents import Agent, Runner` now selects Codex. The wheel includes the compiled engine.\n- Existing Python workflows can use `openai_agents.classic`, including Voice and Python model adapters. Use `openai_agents.realtime` for speech-to-speech applications.\n- Codex agents can react to tool results, compact long conversations, and resume saved checkpoints on another worker.\n- Unlike alpha.2, this release uses the `openai_agents` namespace and always runs Codex from the root API. There is no `agents` alias or provider switch at the root.\n\n## Install\n\nThis GitHub-only prerelease provides four platform wheels and `SHA256SUMS`, as alpha.2 did. It is not published to PyPI.\n\nUse a standard 64-bit CPython 3.10 through 3.14 environment. Run the command for your platform. Each command pins the wheel and its SHA-256 digest, which pip checks before installation.\n\n**Linux x86-64 (glibc 2.28 or newer)**\n\n```sh\npython -m pip install --only-binary=:all: \"https://github.com/openai/openai-agents-python/releases/download/v1.0.0-alpha.3/openai_agents-1.0.0a3-cp310-abi3-manylinux_2_28_x86_64.whl#sha256=69aa2d66eb0fa87e480e6e563adb6e4b3676e004c1387833dbb27cf0f1e2d2d8\"\n```\n\n**Linux ARM64 (glibc 2.28 or newer)**\n\n```sh\npython -m pip install --only-binary=:all: \"https://github.com/openai/openai-agents-python/releases/download/v1.0.0-alpha.3/openai_agents-1.0.0a3-cp310-abi3-manylinux_2_28_aarch64.whl#sha256=476146114344b2495cbd29e74dc9e42f225639575b0fb1af37ea4dcfa1e7c896\"\n```\n\n**macOS 11 or newer on Apple Silicon**\n\n```sh\npython -m pip install --only-binary=:all: \"https://github.com/openai/openai-agents-python/releases/download/v1.0.0-alpha.3/openai_agents-1.0.0a3-cp310-abi3-macosx_11_0_arm64.whl#sha256=cceaac9e998f590f91fd37e2292d807e246c3af1f24fbb49c3530f120c279ade\"\n```\n\n**Windows x64**\n\n```sh\npython -m pip install --only-binary=:all: \"https://github.com/openai/openai-agents-python/releases/download/v1.0.0-alpha.3/openai_agents-1.0.0a3-cp310-abi3-win_amd64.whl#sha256=a23ef9969f083da80b3ec0d36f2f5451687da57f1ba0ccb40fb2887d0e6e37a9\"\n```\n\nFor environment setup, optional dependencies, or source builds, see the [installation guide](https://openai.github.io/openai-agents-python/beta/v1/quickstart/). An unpinned install by distribution name can select v0.\n\n## Run a first turn\n\nSet `OPENAI_API_KEY` and `OPENAI_MODEL` in your environment. Use a model ID available to your project. Save this as `first_turn.py`.\n\n```python\nimport asyncio\nimport os\n\nfrom openai_agents import Agent, Runner\n\n\nasync def main():\n    agent = Agent(model=os.environ[\"OPENAI_MODEL\"])\n    result = await Runner.run(agent, \"Pick a neighborhood in Lisbon.\")\n    print(result.output_text)\n\n\nasyncio.run(main())\n```\n\nRun `python first_turn.py` to print the reply. The request is billable.\n\n## Migrate an existing workflow\n\n- To keep the Python loop, change `from agents import Agent, Runner` to `from openai_agents.classic import Agent, Runner`.\n- Move Realtime imports to `openai_agents.realtime`. Voice remains under Classic.\n- To use Codex, import `Agent` and `Runner` from `openai_agents` and Codex tools from `openai_agents.codex`. Read `result.output_text` instead of Classic's `result.final_output`.\n- Test in a separate environment. Code and saved conversations do not migrate automatically. Keep existing conversations on their original loop until you have verified compatibility.\n\nFor Classic imports, [copy the migration prompt](https://github.com/openai/openai-agents-python/blob/v1.0.0-alpha.3/MIGRATION.md#migration-prompt). [Compare v0 and v1](https://openai.github.io/openai-agents-python/beta/v1/migration/) to choose a migration path, or start with the [v1 documentation](https://openai.github.io/openai-agents-python/beta/v1/) for more examples.\n\n## Release build\n\n[Build and install checks](https://github.com/openai/openai-agents-python/actions/runs/46834670498)\n",
+        "score": 15
+      },
+      "evidence": [
+        {
+          "id": "S1",
+          "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.3",
+          "kind": "release",
+          "title": "OpenAI Agents SDK v1.0.0-alpha.3",
+          "published": "2026-12-02T08:37:55Z",
+          "text": "# OpenAI Agents SDK v1.0.0-alpha.3\n\nBuild agents in Python with the Codex harness. This release runs the same agent loop as the Codex CLI inside your Python process. Your application supplies tools, access checks, approvals, and storage.\n\n## What's changed\n\n- `from openai_agents import Agent, Runner` now selects Codex. The wheel includes the compiled engine.\n- Existing Python workflows can use `openai_agents.classic`, including Voice and Python model adapters. Use `openai_agents.realtime` for speech-to-speech applications.\n- Codex agents can react to tool results, compact long conversations, and resume saved checkpoints on another worker.\n- Unlike alpha.2, this release uses the `openai_agents` namespace and always runs Codex from the root API. There is no `agents` alias or provider switch at the root.\n\n## Install\n\nThis GitHub-only prerelease provides four platform wheels and `SHA256SUMS`, as alpha.2 did. It is not published to PyPI.\n\nUse a standard 64-bit CPython 3.10 through 3.14 environment. Run the command for your platform. Each command pins the wheel and its SHA-256 digest, which pip checks before installation.\n\n**Linux x86-64 (glibc 2.28 or newer)**\n\n```sh\npython -m pip install --only-binary=:all: \"https://github.com/openai/openai-agents-python/releases/download/v1.0.0-alpha.3/openai_agents-1.0.0a3-cp310-abi3-manylinux_2_28_x86_64.whl#sha256=69aa2d66eb0fa87e480e6e563adb6e4b3676e004c1387833dbb27cf0f1e2d2d8\"\n```\n\n**Linux ARM64 (glibc 2.28 or newer)**\n\n```sh\npython -m pip install --only-binary=:all: \"https://github.com/openai/openai-agents-python/releases/download/v1.0.0-alpha.3/openai_agents-1.0.0a3-cp310-abi3-manylinux_2_28_aarch64.whl#sha256=476146114344b2495cbd29e74dc9e42f225639575b0fb1af37ea4dcfa1e7c896\"\n```\n\n**macOS 11 or newer on Apple Silicon**\n\n```sh\npython -m pip install --only-binary=:all: \"https://github.com/openai/openai-agents-python/releases/download/v1.0.0-alpha.3/openai_agents-1.0.0a3-cp310-abi3-macosx_11_0_arm64.whl#sha256=cceaac9e998f590f91fd37e2292d807e246c3af1f24fbb49c3530f120c279ade\"\n```\n\n**Windows x64**\n\n```sh\npython -m pip install --only-binary=:all: \"https://github.com/openai/openai-agents-python/releases/download/v1.0.0-alpha.3/openai_agents-1.0.0a3-cp310-abi3-win_amd64.whl#sha256=a23ef9969f083da80b3ec0d36f2f5451687da57f1ba0ccb40fb2887d0e6e37a9\"\n```\n\nFor environment setup, optional dependencies, or source builds, see the [installation guide](https://openai.github.io/openai-agents-python/beta/v1/quickstart/). An unpinned install by distribution name can select v0.\n\n## Run a first turn\n\nSet `OPENAI_API_KEY` and `OPENAI_MODEL` in your environment. Use a model ID available to your project. Save this as `first_turn.py`.\n\n```python\nimport asyncio\nimport os\n\nfrom openai_agents import Agent, Runner\n\n\nasync def main():\n    agent = Agent(model=os.environ[\"OPENAI_MODEL\"])\n    result = await Runner.run(agent, \"Pick a neighborhood in Lisbon.\")\n    print(result.output_text)\n\n\nasyncio.run(main())\n```\n\nRun `python first_turn.py` to print the reply. The request is billable.\n\n## Migrate an existing workflow\n\n- To keep the Python loop, change `from agents import Agent, Runner` to `from openai_agents.classic import Agent, Runner`.\n- Move Realtime imports to `openai_agents.realtime`. Voice remains under Classic.\n- To use Codex, import `Agent` and `Runner` from `openai_agents` and Codex tools from `openai_agents.codex`. Read `result.output_text` instead of Classic's `result.final_output`.\n- Test in a separate environment. Code and saved conversations do not migrate automatically. Keep existing conversations on their original loop until you have verified compatibility.\n\nFor Classic imports, [copy the migration prompt](https://github.com/openai/openai-agents-python/blob/v1.0.0-alpha.3/MIGRATION.md#migration-prompt). [Compare v0 and v1](https://openai.github.io/openai-agents-python/beta/v1/migration/) to choose a migration path, or start with the [v1 documentation](https://openai.github.io/openai-agents-python/beta/v1/) for more examples.\n\n## Release build\n\n[Build and install checks](https://github.com/openai/openai-agents-python/actions/runs/46834670498)\n"
+        }
+      ],
+      "warnings": [],
+      "analysis": null,
+      "usage": {}
+    },
+    {
+      "candidate": {
+        "id": "d65a085b508501bce24b",
+        "kind": "release",
+        "repo": "langchain-ai/langgraph",
+        "title": "langgraph-cli==0.4.45",
+        "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.45",
+        "published": "2026-12-01T20:56:52Z",
+        "tag": "cli==0.4.45",
+        "prerelease": false,
+        "text": "Changes since cli==0.4.44\n\n* release(cli): 0.4.45 (#9974)\n* feat(cli): accept unchanged create-only flags when updating an Agent Server (#9943)",
+        "score": 11
+      },
+      "evidence": [
+        {
+          "id": "S1",
+          "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.45",
+          "kind": "release",
+          "title": "langgraph-cli==0.4.45",
+          "published": "2026-12-01T20:56:52Z",
+          "text": "Changes since cli==0.4.44\n\n* release(cli): 0.4.45 (#9974)\n* feat(cli): accept unchanged create-only flags when updating an Agent Server (#9943)"
+        }
+      ],
+      "warnings": [],
+      "analysis": null,
+      "usage": {}
+    }
+  ]
+}
