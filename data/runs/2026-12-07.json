@@ -1,0 +1,63 @@
+{
+  "day": "2026-12-07",
+  "mode": "collect",
+  "fetched_at": "2026-12-06T23:56:07.224672+00:00",
+  "errors": [],
+  "candidate_count": 2,
+  "records": [
+    {
+      "candidate": {
+        "id": "5f11de0ecd2801a3ade7",
+        "kind": "release",
+        "repo": "openai/openai-agents-python",
+        "title": "OpenAI Agents SDK v1.0.0-alpha.4",
+        "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.4",
+        "published": "2026-12-04T03:46:21Z",
+        "tag": "v1.0.0-alpha.4",
+        "prerelease": true,
+        "text": "# OpenAI Agents SDK v1.0.0-alpha.4\n\nCustom instructions now replace the Codex base prompt when supplied to `Agent`. When you omit instructions, the default prompt stays in place. Set `instructions_mode=\"codex\"` to append your instructions to the base prompt as in alpha.3.\n\n## Highlights\n\n- Validate final answers against JSON Schema before returning them to callers.\n- Apply tool policies and defer individual function definitions. Let Codex recover from invalid arguments in the same turn for decorated functions without approval or an input transform.\n- Connect MCP servers, including stdio servers running in sandboxes. Call another agent as a tool.\n- Use the A2A client to contact approved endpoints and continue tasks that need more input.\n- Store session checkpoints in Redis, filter conversation snapshots before storage, and trace streams with OpenTelemetry.\n- Test offline with scripted Responses API replies and explore new sandbox examples.\n\n## Upgrade\n\n- Replace deprecated Codex `Runner` calls with `agent.run()`. Omit the deprecated `Agent.name`.\n- Replace `RealtimeRunner` with `agent.start()`.\n- Upgrade all workers sharing a SQLite session database together.\n\nFor v0 applications, keep the Python loop by moving most `agents` imports to `openai_agents.classic`. Move Realtime imports to `openai_agents.realtime`. See the [v1 import mapping](https://github.com/openai/openai-agents-python/blob/v1-alpha/MIGRATION.md#update-existing-imports).\n\n## Install\n\nInstall the compiled GitHub release wheel for your platform. The wheels support standard 64-bit CPython 3.10-3.14 and include the Codex runtime. No Rust toolchain is needed.\n\nUse a virtual environment. Keep v0 in a separate environment because both versions use the `openai-agents` package name.\n\nChoose your platform below. pip verifies the SHA-256 digest.\n\n**Linux x86-64 (glibc 2.28 or newer)**\n\n```sh\npython -m pip install --only-binary=:all: \"https://github.com/openai/openai-agents-python/releases/download/v1.0.0-alpha.4/openai_agents-1.0.0a4-cp310-abi3-manylinux_2_28_x86_64.whl#sha256=d2a45e49bae501d10a196b812ae3ba2b252be384e3e60891b9c51158fb7017e9\"\n```\n\n**Linux ARM64 (glibc 2.28 or newer)**\n\n```sh\npython -m pip install --only-binary=:all: \"https://github.com/openai/openai-agents-python/releases/download/v1.0.0-alpha.4/openai_agents-1.0.0a4-cp310-abi3-manylinux_2_28_aarch64.whl#sha256=dd4589c1ebac43b76d4f85036725092fa153788fce28c5b993a26f46cf94014d\"\n```\n\n**macOS 11 or newer on Apple Silicon**\n\n```sh\npython -m pip install --only-binary=:all: \"https://github.com/openai/openai-agents-python/releases/download/v1.0.0-alpha.4/openai_agents-1.0.0a4-cp310-abi3-macosx_11_0_arm64.whl#sha256=f70e1696a01c83a8082e8e3fed676022005681e6d1987e3d18a9fe77baf6dd6e\"\n```\n\n**Windows x64**\n\n```powershell\npython -m pip install --only-binary=:all: \"https://github.com/openai/openai-agents-python/releases/download/v1.0.0-alpha.4/openai_agents-1.0.0a4-cp310-abi3-win_amd64.whl#sha256=1295f9d12af5fbb447b6e71757a71a38513c7e8e6591a9336c00f32388d270b0\"\n```\n\nCheck the installation offline. This check is unbilled and requires no API key.\n\n```sh\npython -I -m openai_agents.codex\n```\n\nExpect Codex runtime version `0.172.0`.\n\n## Run a history tutor\n\nSet `OPENAI_API_KEY` to your OpenAI API key and `OPENAI_MODEL` to a Codex-compatible model available to your project.\n\nSave this as `tutor.py`.\n\n```python\nimport asyncio\nimport os\n\nfrom openai_agents import Agent\n\n\nasync def main():\n    agent = Agent(\n        model=os.environ[\"OPENAI_MODEL\"],\n        instructions=\"Answer history questions clearly.\",\n    )\n    prompt = \"When did the Western Roman Empire fall?\"\n    result = await agent.run(prompt)\n    print(result.output_text)\n\n\nasyncio.run(main())\n```\n\nRun the tutor to make a billable OpenAI Responses API request.\n\n```sh\npython tutor.py\n```\n\nExpect an answer mentioning 476 CE.\n\n## Release details\n\n[Full changelog](https://github.com/openai/openai-agents-python/compare/v1.0.0-alpha.3...v1.0.0-alpha.4)\n\n[Wheel build](https://github.com/openai/openai-agents-python/actions/runs/47254419254)",
+        "score": 15
+      },
+      "evidence": [
+        {
+          "id": "S1",
+          "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.4",
+          "kind": "release",
+          "title": "OpenAI Agents SDK v1.0.0-alpha.4",
+          "published": "2026-12-04T03:46:21Z",
+          "text": "# OpenAI Agents SDK v1.0.0-alpha.4\n\nCustom instructions now replace the Codex base prompt when supplied to `Agent`. When you omit instructions, the default prompt stays in place. Set `instructions_mode=\"codex\"` to append your instructions to the base prompt as in alpha.3.\n\n## Highlights\n\n- Validate final answers against JSON Schema before returning them to callers.\n- Apply tool policies and defer individual function definitions. Let Codex recover from invalid arguments in the same turn for decorated functions without approval or an input transform.\n- Connect MCP servers, including stdio servers running in sandboxes. Call another agent as a tool.\n- Use the A2A client to contact approved endpoints and continue tasks that need more input.\n- Store session checkpoints in Redis, filter conversation snapshots before storage, and trace streams with OpenTelemetry.\n- Test offline with scripted Responses API replies and explore new sandbox examples.\n\n## Upgrade\n\n- Replace deprecated Codex `Runner` calls with `agent.run()`. Omit the deprecated `Agent.name`.\n- Replace `RealtimeRunner` with `agent.start()`.\n- Upgrade all workers sharing a SQLite session database together.\n\nFor v0 applications, keep the Python loop by moving most `agents` imports to `openai_agents.classic`. Move Realtime imports to `openai_agents.realtime`. See the [v1 import mapping](https://github.com/openai/openai-agents-python/blob/v1-alpha/MIGRATION.md#update-existing-imports).\n\n## Install\n\nInstall the compiled GitHub release wheel for your platform. The wheels support standard 64-bit CPython 3.10-3.14 and include the Codex runtime. No Rust toolchain is needed.\n\nUse a virtual environment. Keep v0 in a separate environment because both versions use the `openai-agents` package name.\n\nChoose your platform below. pip verifies the SHA-256 digest.\n\n**Linux x86-64 (glibc 2.28 or newer)**\n\n```sh\npython -m pip install --only-binary=:all: \"https://github.com/openai/openai-agents-python/releases/download/v1.0.0-alpha.4/openai_agents-1.0.0a4-cp310-abi3-manylinux_2_28_x86_64.whl#sha256=d2a45e49bae501d10a196b812ae3ba2b252be384e3e60891b9c51158fb7017e9\"\n```\n\n**Linux ARM64 (glibc 2.28 or newer)**\n\n```sh\npython -m pip install --only-binary=:all: \"https://github.com/openai/openai-agents-python/releases/download/v1.0.0-alpha.4/openai_agents-1.0.0a4-cp310-abi3-manylinux_2_28_aarch64.whl#sha256=dd4589c1ebac43b76d4f85036725092fa153788fce28c5b993a26f46cf94014d\"\n```\n\n**macOS 11 or newer on Apple Silicon**\n\n```sh\npython -m pip install --only-binary=:all: \"https://github.com/openai/openai-agents-python/releases/download/v1.0.0-alpha.4/openai_agents-1.0.0a4-cp310-abi3-macosx_11_0_arm64.whl#sha256=f70e1696a01c83a8082e8e3fed676022005681e6d1987e3d18a9fe77baf6dd6e\"\n```\n\n**Windows x64**\n\n```powershell\npython -m pip install --only-binary=:all: \"https://github.com/openai/openai-agents-python/releases/download/v1.0.0-alpha.4/openai_agents-1.0.0a4-cp310-abi3-win_amd64.whl#sha256=1295f9d12af5fbb447b6e71757a71a38513c7e8e6591a9336c00f32388d270b0\"\n```\n\nCheck the installation offline. This check is unbilled and requires no API key.\n\n```sh\npython -I -m openai_agents.codex\n```\n\nExpect Codex runtime version `0.172.0`.\n\n## Run a history tutor\n\nSet `OPENAI_API_KEY` to your OpenAI API key and `OPENAI_MODEL` to a Codex-compatible model available to your project.\n\nSave this as `tutor.py`.\n\n```python\nimport asyncio\nimport os\n\nfrom openai_agents import Agent\n\n\nasync def main():\n    agent = Agent(\n        model=os.environ[\"OPENAI_MODEL\"],\n        instructions=\"Answer history questions clearly.\",\n    )\n    prompt = \"When did the Western Roman Empire fall?\"\n    result = await agent.run(prompt)\n    print(result.output_text)\n\n\nasyncio.run(main())\n```\n\nRun the tutor to make a billable OpenAI Responses API request.\n\n```sh\npython tutor.py\n```\n\nExpect an answer mentioning 476 CE.\n\n## Release details\n\n[Full changelog](https://github.com/openai/openai-agents-python/compare/v1.0.0-alpha.3...v1.0.0-alpha.4)\n\n[Wheel build](https://github.com/openai/openai-agents-python/actions/runs/47254419254)"
+        }
+      ],
+      "warnings": [],
+      "analysis": null,
+      "usage": {}
+    },
+    {
+      "candidate": {
+        "id": "14955a9bc6cc8ed076c7",
+        "kind": "release",
+        "repo": "anthropics/claude-agent-sdk-python",
+        "title": "v0.2.190",
+        "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.190",
+        "published": "2026-12-04T20:32:18Z",
+        "tag": "v0.2.190",
+        "prerelease": false,
+        "text": "\n---\n\n**PyPI:** https://pypi.org/project/claude-agent-sdk/0.2.190/\n\n```bash\npip install claude-agent-sdk==0.2.190\n```\n",
+        "score": 11
+      },
+      "evidence": [
+        {
+          "id": "S1",
+          "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.190",
+          "kind": "release",
+          "title": "v0.2.190",
+          "published": "2026-12-04T20:32:18Z",
+          "text": "\n---\n\n**PyPI:** https://pypi.org/project/claude-agent-sdk/0.2.190/\n\n```bash\npip install claude-agent-sdk==0.2.190\n```\n"
+        }
+      ],
+      "warnings": [],
+      "analysis": null,
+      "usage": {}
+    }
+  ]
+}
