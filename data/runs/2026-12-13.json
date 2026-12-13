@@ -1,0 +1,63 @@
+{
+  "day": "2026-12-13",
+  "mode": "collect",
+  "fetched_at": "2026-12-13T00:17:30.617598+00:00",
+  "errors": [],
+  "candidate_count": 21,
+  "records": [
+    {
+      "candidate": {
+        "id": "540a8f8ffb2b751f35b6",
+        "kind": "release",
+        "repo": "anthropics/claude-agent-sdk-python",
+        "title": "v0.2.192",
+        "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.192",
+        "published": "2026-12-11T09:14:43Z",
+        "tag": "v0.2.192",
+        "prerelease": false,
+        "text": "\n---\n\n**PyPI:** https://pypi.org/project/claude-agent-sdk/0.2.192/\n\n```bash\npip install claude-agent-sdk==0.2.192\n```\n",
+        "score": 11
+      },
+      "evidence": [
+        {
+          "id": "S1",
+          "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.192",
+          "kind": "release",
+          "title": "v0.2.192",
+          "published": "2026-12-11T09:14:43Z",
+          "text": "\n---\n\n**PyPI:** https://pypi.org/project/claude-agent-sdk/0.2.192/\n\n```bash\npip install claude-agent-sdk==0.2.192\n```\n"
+        }
+      ],
+      "warnings": [],
+      "analysis": null,
+      "usage": {}
+    },
+    {
+      "candidate": {
+        "id": "41a7e968f18431120a8d",
+        "kind": "release",
+        "repo": "langchain-ai/langgraph",
+        "title": "langgraph-cli==0.5.1",
+        "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.1",
+        "published": "2026-12-11T00:26:40Z",
+        "tag": "cli==0.5.1",
+        "prerelease": false,
+        "text": "Changes since cli==0.5.0\n\n* release(cli): 0.5.1 (#10114)\n* fix(cli): require langgraph-api 0.20.1 or newer in the inmem extra (#10113)\n* fix(cli): honor --agent-server-type for --image-uri and --push-to on data planes (#9944)\n* chore(deps): bump the minor-and-patch group in /libs/cli/js-monorepo-example with 3 updates (#10055)\n* chore(deps): bump the minor-and-patch group in /libs/cli/js-examples with 3 updates (#10059)\n* chore(deps): bump langgraph-api from 0.19.1 to 0.19.3 in /libs/cli in the minor-and-patch group (#10060)",
+        "score": 11
+      },
+      "evidence": [
+        {
+          "id": "S1",
+          "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.1",
+          "kind": "release",
+          "title": "langgraph-cli==0.5.1",
+          "published": "2026-12-11T00:26:40Z",
+          "text": "Changes since cli==0.5.0\n\n* release(cli): 0.5.1 (#10114)\n* fix(cli): require langgraph-api 0.20.1 or newer in the inmem extra (#10113)\n* fix(cli): honor --agent-server-type for --image-uri and --push-to on data planes (#9944)\n* chore(deps): bump the minor-and-patch group in /libs/cli/js-monorepo-example with 3 updates (#10055)\n* chore(deps): bump the minor-and-patch group in /libs/cli/js-examples with 3 updates (#10059)\n* chore(deps): bump langgraph-api from 0.19.1 to 0.19.3 in /libs/cli in the minor-and-patch group (#10060)"
+        }
+      ],
+      "warnings": [],
+      "analysis": null,
+      "usage": {}
+    }
+  ]
+}
