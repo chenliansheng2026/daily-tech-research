@@ -1,4 +1,4 @@
-# 定时任务提示词生成器 · GitHub 调研
+# 定时任务提示词助手 · GitHub 调研
 
 最接近的项目是 [github-trending-weekly-skill](https://github.com/zuifanqumingzi/github-trending-weekly-skill)。它已经解决了「问清偏好、拼好提示词、交给不同产品」的问题。本次检索还没有找到同时面向豆包、千问和 Codex，能按兴趣生成「领域动态 + 热点项目」任务描述的完整实现。
 

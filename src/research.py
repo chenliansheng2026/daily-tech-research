@@ -58,7 +58,7 @@ def request(url: str, *, headers=None, payload=None, max_bytes=5_000_000, timeou
         def redirect_request(self, req, fp, code, msg, new_headers, new_url):
             return None
 
-    hdr = {"User-Agent": "daily-tech-research/1.0", **(headers or {})}
+    hdr = {"User-Agent": "scheduled-task-writer/1.0", **(headers or {})}
     data = None if payload is None else json.dumps(payload).encode()
     if data is not None:
         hdr["Content-Type"] = "application/json"

@@ -1,4 +1,4 @@
 interface:
-  display_name: "定时任务提示词生成器"
+  display_name: "定时任务提示词助手"
   short_description: "为豆包、千问和 Codex 编写可直接复制的定时任务描述"
   default_prompt: "用 $scheduled-task-writer 帮我写一个豆包定时任务，每天早上整理 AI Agent 最新动态和热门开源项目。"

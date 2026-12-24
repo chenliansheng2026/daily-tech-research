@@ -21,7 +21,7 @@ concurrency:
 
 jobs:
   research:
-    if: github.repository == 'chenliansheng2026/daily-tech-research'
+    if: github.repository == 'chenliansheng2026/scheduled-task-writer'
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
